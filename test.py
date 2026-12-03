@@ -1,6 +1,4 @@
-"""Контрольные проверки вычислителя варианта 4."""
-
-from part1_primitive_recursion import (
+from primitive_recursion import (
     Z,
     compute,
     compute_encoded,
