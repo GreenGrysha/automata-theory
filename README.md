@@ -286,7 +286,6 @@ python abstract_interpretation.py
 
 ```bash
 python test.py
-python abstract_interpretation.py
 python abstract_interpreter.py
 ```
 
